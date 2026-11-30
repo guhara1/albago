@@ -949,7 +949,8 @@
           "href": "../../guide/spa.html"
         }
       ],
-      "used": false
+      "used": true,
+      "published_at": "2026-11-30"
     },
     {
       "slug": "freelance-vs-employee-tradeoff",
